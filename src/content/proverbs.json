@@ -1,0 +1,2714 @@
+[
+  {
+    "id": "sancho",
+    "expression": "Al buen callar llaman Sancho",
+    "literal": "They call prudent silence Sancho.",
+    "meaning": "Sometimes the wisest response is to hold your tongue.",
+    "equivalent": "Silence is golden.",
+    "explanation": "Cuando hablar puede empeorar las cosas, a veces conviene guardar silencio.",
+    "region": "castillo",
+    "difficulty": 3,
+    "categories": [
+      "discreción",
+      "prudencia"
+    ],
+    "usage": "Poco usado según el Refranero multilingüe.",
+    "regionalUsage": "Documentado en el refranero histórico castellano.",
+    "uncertainty": "Se propone tanto que Sancho designa al rey Sancho II como que equivale a santo. El origen queda abierto.",
+    "variants": [
+      "A buen callar llaman Sancho",
+      "Al buen callar llaman santo"
+    ],
+    "examples": [
+      {
+        "es": "En la cena, Víctor oyó una provocación y siguió sirviendo la sopa.",
+        "en": "At dinner, Víctor ignored a jab and kept serving soup."
+      },
+      {
+        "es": "Mientras se aclaraba el malentendido, Ada no repitió el rumor.",
+        "en": "While the misunderstanding was being cleared up, Ada kept the rumor to herself."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "El heraldo me llamó cobarde delante de toda la sala. Si le devuelvo el insulto, la reina tendrá que parar la audiencia. ¿Me guardo la respuesta?",
+        "en": "The herald called me a coward in front of the court. If I insult him back, the queen will have to stop the hearing. Should I hold my tongue?"
+      },
+      {
+        "es": "La consejera me dio permiso para hacer una última objeción. Ya han corregido el decreto; si ahora me pongo a enumerar quién se equivocó, volvemos a empezar.",
+        "en": "The councilor gave me leave to make one final objection. They've fixed the decree; if I list everyone who got it wrong, we'll be right back where we started."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Callar siempre demuestra que uno está de acuerdo.",
+        "en": "Silence always shows agreement."
+      },
+      {
+        "es": "Contestar a cada ofensa protege tu reputación.",
+        "en": "Answering every insult protects your reputation."
+      },
+      {
+        "es": "Quien sabe un secreto debe contarlo pronto.",
+        "en": "If you know a secret, you should share it quickly."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 1,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Lng=0&Par=58159"
+      ]
+    }
+  },
+  {
+    "id": "buhonero",
+    "expression": "Cada buhonero alaba sus agujas",
+    "literal": "Every peddler praises their needles.",
+    "meaning": "Sellers are quick to praise their own wares, just as people tend to praise themselves.",
+    "equivalent": null,
+    "explanation": "Quien vende algo suele decir que es excelente. También se dice de la gente que exagera sus propias cualidades.",
+    "region": "mercado",
+    "difficulty": 3,
+    "categories": [
+      "comercio",
+      "presunción"
+    ],
+    "usage": "Arcaico. Buhonero era un vendedor ambulante de artículos pequeños.",
+    "regionalUsage": "Documentado en el refranero castellano.",
+    "uncertainty": null,
+    "variants": [
+      "Cada buhonero alaba a sus agujas"
+    ],
+    "examples": [
+      {
+        "es": "Al comparar dos bicicletas usadas, Pablo no dio por hecho que la suya fuera mejor porque lo dijera el dueño.",
+        "en": "When comparing used bikes, Pablo didn't assume one was better just because its owner said so."
+      },
+      {
+        "es": "Inés dijo que su equipo era el favorito mucho antes de empezar el torneo.",
+        "en": "Inés called her own team the favorite long before the tournament began."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "¡Las mejores agujas del reino! Eso grita la vendedora de al lado. Si le preguntara al carretero, diría que las suyas hacen hasta el café. ¿Por qué será?",
+        "en": "The best needles in the kingdom! That's what the stallholder next door shouts. The cart seller would say his can even make coffee. Why do they do that?"
+      },
+      {
+        "es": "El zapatero puso cinco estrellas a sus propios cordones. Cuando se lo señalé, sacó otro cartel que decía que también era el mejor crítico del mercado.",
+        "en": "The cobbler gave his own laces five stars. When I pointed it out, he unfurled another sign saying he was also the market's best critic."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Los comerciantes comprenden mejor los gustos ajenos que los propios.",
+        "en": "Merchants understand other people's tastes better than their own."
+      },
+      {
+        "es": "Para vender, conviene empezar contando los defectos del producto.",
+        "en": "The best sales tactic is to lead with what's wrong with your goods."
+      },
+      {
+        "es": "La mejor mercancía siempre cuesta más.",
+        "en": "The best goods always cost more."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 2,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Par=58290&Lng=0",
+        "https://cvc.cervantes.es/Lengua/biblioteca_fraseologica/r1_cantera/paremias_03.htm"
+      ]
+    }
+  },
+  {
+    "id": "gallo",
+    "expression": "Cada gallo canta en su muladar",
+    "literal": "Each rooster crows on its own dung heap.",
+    "meaning": "People have authority in their own territory and may show their true selves among familiar company.",
+    "equivalent": "A man's home is his castle.",
+    "explanation": "Cada quien manda en su propia casa. También se dice de quien se muestra tal como es entre los suyos.",
+    "region": "alba",
+    "difficulty": 3,
+    "categories": [
+      "territorio",
+      "autoridad"
+    ],
+    "usage": "En desuso según el Refranero multilingüe. Muladar es un lugar donde se amontona estiércol.",
+    "regionalUsage": "Documentado en refraneros castellanos y en literatura temprana.",
+    "uncertainty": null,
+    "variants": [
+      "Cada gallo, en su muladar",
+      "Cada gallo cante en su muladar"
+    ],
+    "examples": [
+      {
+        "es": "En su taller, la abuela determina en qué orden se usan las herramientas.",
+        "en": "In her workshop, Grandma decides the order in which tools get used."
+      },
+      {
+        "es": "Celia casi no habla en clase, pero en su barrio dirige el coro.",
+        "en": "Celia barely speaks in class, but in her neighborhood she leads the choir."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Un viajero movió los taburetes de mi patio. Pues podrá dirigir su posada, pero aquí mi puerta no se queda sin paso. ¿Cómo se lo digo con gracia?",
+        "en": "A visitor moved the stools in my courtyard. He can run his inn, but I'll decide how people get to my door. How do I say that with some wit?"
+      },
+      {
+        "es": "Bruna apenas dice dos palabras en la plaza. En cuanto volvemos a su cocina, decide quién corta, quién prueba y hasta en qué silla me siento.",
+        "en": "Bruna barely says two words in the square. As soon as we get to her kitchen, she decides who chops, who tastes, and even where I sit."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Conviene mandar igual en todas partes.",
+        "en": "You should take charge wherever you go."
+      },
+      {
+        "es": "Los vecinos deben repartirse todas las decisiones de cada casa.",
+        "en": "Neighbors should share a say in all household decisions."
+      },
+      {
+        "es": "El más ruidoso se gana el puesto de jefe.",
+        "en": "The loudest person earns the right to lead."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 3,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://cvc.cervantes.es/lengua/refranero/Ficha.aspx?Lng=0&Par=58297"
+      ]
+    }
+  },
+  {
+    "id": "martes",
+    "expression": "Cada martes tiene su domingo",
+    "literal": "Every Tuesday has its Sunday.",
+    "meaning": "Bad stretches give way to better ones.",
+    "equivalent": "Every cloud has a silver lining.",
+    "explanation": "Si hoy toca una mala racha, puede venir una época mejor. El martes representa el esfuerzo y el domingo, el descanso.",
+    "region": "puerto",
+    "difficulty": 3,
+    "categories": [
+      "esperanza",
+      "fortuna"
+    ],
+    "usage": "En desuso según el Refranero multilingüe. Usa un día laborable y otro festivo como imagen.",
+    "regionalUsage": "Documentado en repertorios castellanos y gallegos, en formas distintas.",
+    "uncertainty": null,
+    "variants": [],
+    "examples": [
+      {
+        "es": "Tras dos semanas de cierres, el sendero abrió con una mañana despejada.",
+        "en": "After two weeks of closures, the trail reopened on a clear morning."
+      },
+      {
+        "es": "La temporada floja del puesto terminó cuando volvieron las fiestas del barrio.",
+        "en": "The stall's slow season ended when the neighborhood festivities returned."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Tres galernas y ni una sardina. Hoy la marea baja tranquila y ya se ve platear el agua. Casi había olvidado que una mala racha se acaba.",
+        "en": "Three storms and not a single sardine. Today's gentle ebb tide has silvered the water with fish. I'd almost forgotten that a bad run can end."
+      },
+      {
+        "es": "Se nos rompió el timón el lunes y perdimos la carga el miércoles. Esta mañana llegó un bote de vecinos que traían un timón y un cajón de churros.",
+        "en": "Our rudder broke on Monday, and we lost our cargo on Wednesday. This morning a boatload of neighbors brought us a rudder and a box of churros."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Las penas se acumulan sin dejar espacio a nada bueno.",
+        "en": "Troubles pile up until there's no room for anything good."
+      },
+      {
+        "es": "Un día libre vale más si siempre cae en domingo.",
+        "en": "A day off is worth more if it always falls on a Sunday."
+      },
+      {
+        "es": "Es mejor no contar con la suerte y dejarlo todo preparado.",
+        "en": "It's best to prepare everything and leave nothing to luck."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 4,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Lng=0&Par=58301"
+      ]
+    }
+  },
+  {
+    "id": "feria",
+    "expression": "Cada uno habla de la feria como le va en ella",
+    "literal": "Everyone talks about the fair according to how it goes for them.",
+    "meaning": "Judgments about a shared event depend on one's own experience of it.",
+    "equivalent": null,
+    "explanation": "Cada persona cuenta el mismo hecho según lo que le pasó a ella.",
+    "region": "mercado",
+    "difficulty": 2,
+    "categories": [
+      "perspectiva",
+      "experiencia"
+    ],
+    "usage": "Poco usado según el Refranero multilingüe. La imagen de la feria sirve para un mismo suceso vivido de modos distintos.",
+    "regionalUsage": "El Refranero multilingüe documenta «cada quien» en Colombia y una versión sobre el velorio en Puerto Rico.",
+    "uncertainty": null,
+    "variants": [
+      "Cada uno dice de la feria como le va en ella",
+      "Cada uno habla de la feria según le va en ella",
+      "Cada quien habla de la feria como le fue en ella",
+      "Cada cual habla del velorio según le fue en él"
+    ],
+    "examples": [
+      {
+        "es": "Mi vecino celebró la lluvia porque salvó sus tomates. A mí me estropeó la mudanza.",
+        "en": "My neighbor cheered the rain because it saved his tomatoes. It ruined my move."
+      },
+      {
+        "es": "Para quien vendió todo, la feria fue un éxito. Para quien perdió la cartera, fue un desastre.",
+        "en": "To the seller who sold out, the fair was a triumph. To the person who lost their wallet, it was a disaster."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Uno dice que esta feria fue un asco, otro dice que fue la mejor en años. El primero se quedó sin cambio; el otro vendió hasta el mantel. ¿Cómo se entiende?",
+        "en": "One person says the fair was awful; another says it was the best in years. The first ran out of change; the other sold everything down to the tablecloth. How can that be?"
+      },
+      {
+        "es": "La señora del puesto dice que la lluvia le arruinó el día. El que vende paraguas dice que fue un regalo. Estaban a dos pasos el uno del otro.",
+        "en": "The woman at the stall says the rain ruined her day. The umbrella seller says it was a gift. They stood two paces apart."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "La gente solo recuerda lo que ocurrió al final de una feria.",
+        "en": "People only remember what happened at the end of a fair."
+      },
+      {
+        "es": "Gana quien sabe presentar mejor su mercancía.",
+        "en": "The winner is whoever presents their wares best."
+      },
+      {
+        "es": "Los que llegan temprano siempre se divierten más.",
+        "en": "Early arrivals always have a better time."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 5,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Lng=0&Par=58311"
+      ]
+    }
+  },
+  {
+    "id": "compania",
+    "expression": "Dime con quien andas y te diré quién eres",
+    "literal": "Tell me whom you go around with and I'll tell you who you are.",
+    "meaning": "Your usual companions can reveal something about your character.",
+    "equivalent": "A man is known by the company he keeps.",
+    "explanation": "Conocer a las personas con las que pasas tiempo ayuda a entender tus costumbres o tus valores.",
+    "region": "valle",
+    "difficulty": 2,
+    "categories": [
+      "amistad",
+      "carácter"
+    ],
+    "usage": "Reconocible en conversación. Quién lleva tilde en la grafía normativa de ambas interrogativas indirectas.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [
+      "Dime con quién andas y te diré quién eres"
+    ],
+    "examples": [
+      {
+        "es": "Nora se junta con gente que arregla bicicletas para el barrio, y sus fines de semana se parecen cada vez más a los de ellos.",
+        "en": "Nora spends time with the neighborhood bike repair volunteers, and her weekends increasingly look like theirs."
+      },
+      {
+        "es": "Al saber que Amaro ensayaba con la comparsa, entendí de dónde le venían sus amigos más cercanos.",
+        "en": "Learning that Amaro rehearsed with the carnival group told me where his closest friends came from."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "No sabía nada de la nueva guía. Pero se sentó con quienes, hace dos inviernos, nos trajeron comida sin pedir nada. ¿Qué te dice eso de ella?",
+        "en": "I knew nothing about the new guide. Then she sat with the people who brought us food two winters ago without asking a thing. What does that suggest about her?"
+      },
+      {
+        "es": "No conocía a Elvira, pero siempre la veo con la comparsa que ensaya para alegrar la residencia. Cuando buscábamos ayuda para la fiesta, me acordé de ella.",
+        "en": "I didn't know Elvira, but I always see her with the band that rehearses for the care home. When we needed help for the festival, I thought of her."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Solo la familia enseña cómo comportarse.",
+        "en": "Only family teaches you how to behave."
+      },
+      {
+        "es": "Tus amigos deben parecerse a ti desde el primer día.",
+        "en": "Your friends must be like you from the first day."
+      },
+      {
+        "es": "Es bueno cambiar de amigos cada vez que cambias de oficio.",
+        "en": "You should change friends whenever you change trades."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 6,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": []
+    }
+  },
+  {
+    "id": "comen",
+    "expression": "Donde comen dos, comen tres",
+    "literal": "Where two can eat, three can eat.",
+    "meaning": "There is often enough room or enough to share with one more person.",
+    "equivalent": null,
+    "explanation": "Si ya hemos preparado algo para dos, podemos hacer un pequeño esfuerzo e incluir a otra persona.",
+    "region": "valle",
+    "difficulty": 1,
+    "categories": [
+      "generosidad",
+      "hospitalidad"
+    ],
+    "usage": "Refrán familiar. Puede usarse al repartir comida, tiempo o espacio.",
+    "regionalUsage": "También se documenta «Donde come uno, comen dos» en Colombia.",
+    "uncertainty": null,
+    "variants": [
+      "Donde come uno, comen dos",
+      "Donde comen tres, comen cuatro",
+      "Donde comen cuatro, comen cinco"
+    ],
+    "examples": [
+      {
+        "es": "Pensábamos cenar solos, pero pusimos otro plato para la vecina que acababa de llegar.",
+        "en": "We expected to dine on our own, but we laid another plate for the neighbor who had just arrived."
+      },
+      {
+        "es": "En el coche quedaba un asiento. Tania dejó la bolsa en el suelo para que pudiera venir su compañera.",
+        "en": "There was one seat left in the car. Tania moved her bag to the floor so her colleague could come along."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Quedamos en que la comida era para mi hermano y para mí. Acaba de llegar el cartero empapado. Un poco más de caldo y tenemos tres platos. ¿Qué le digo?",
+        "en": "The meal was meant for my brother and me. The mail carrier just arrived soaked. A little more broth and we've got three plates. What shall I tell him?"
+      },
+      {
+        "es": "El banco del mirador estaba reservado para seis. Si movemos las mochilas, la excursionista que se perdió podrá sentarse con nosotros.",
+        "en": "The lookout bench was set aside for six. If we move our bags, the hiker who lost her way can sit with us."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Si hay pocos recursos, compartir siempre empeora las cosas.",
+        "en": "Sharing always makes things worse when resources are scarce."
+      },
+      {
+        "es": "Hay que servir a cada invitado una comida distinta.",
+        "en": "Every guest should be served a different meal."
+      },
+      {
+        "es": "Un huésped agradecido debe traer su propia comida.",
+        "en": "A grateful guest should bring their own meal."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 7,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Lng=0&Par=58722"
+      ]
+    }
+  },
+  {
+    "id": "amor-ciego",
+    "expression": "El amor es ciego",
+    "literal": "Love is blind.",
+    "meaning": "Being in love can make people overlook another person's flaws.",
+    "equivalent": "Love is blind.",
+    "explanation": "Cuando queremos mucho a alguien, a veces nos cuesta ver sus defectos.",
+    "region": "valle",
+    "difficulty": 1,
+    "categories": [
+      "amor",
+      "percepción"
+    ],
+    "usage": "Fórmula breve reconocible en múltiples lenguas.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [],
+    "examples": [
+      {
+        "es": "Luis pensaba que todos los olvidos de su pareja eran encantadores. A su compañera de piso no le hacían gracia.",
+        "en": "Luis thought his partner's forgetfulness was charming. His roommate did not."
+      },
+      {
+        "es": "Sara disculpó tres plantones seguidos porque estaba ilusionada con la relación.",
+        "en": "Sara excused being stood up three times in a row because she was excited about the relationship."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Mi hermana jura que su novio canta de maravilla. A mí me ha rajado dos vasos con el mismo do. ¿Cómo oye ella una cosa y yo otra?",
+        "en": "My sister swears her boyfriend sings beautifully. The same high C has cracked two of my glasses. How do we hear him so differently?"
+      },
+      {
+        "es": "A mi amigo le parece adorable que su novia se olvide de la hora. Yo ya llevo dos funciones de teatro que él tuvo que ver sin ella.",
+        "en": "My friend thinks it's adorable that his girlfriend forgets the time. That's two theater shows I've watched him sit through without her."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Los enamorados ven defectos donde no los hay.",
+        "en": "People in love see flaws where there are none."
+      },
+      {
+        "es": "El amor solo dura mientras hay un secreto.",
+        "en": "Love only lasts as long as there is a secret."
+      },
+      {
+        "es": "Quien quiere a alguien debe corregir todos sus defectos.",
+        "en": "If you love someone you must correct every flaw."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 8,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": []
+    }
+  },
+  {
+    "id": "amor-iguala",
+    "expression": "El amor todo lo iguala",
+    "literal": "Love makes everything equal.",
+    "meaning": "Love can bridge differences in social position, wealth, or circumstances.",
+    "equivalent": "Love conquers all.",
+    "explanation": "El cariño puede hacer que diferencias de riqueza, oficio o procedencia pesen menos.",
+    "region": "valle",
+    "difficulty": 2,
+    "categories": [
+      "amor",
+      "igualdad"
+    ],
+    "usage": "Tradicional. Se entiende también fuera del lenguaje amoroso histórico.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [],
+    "examples": [
+      {
+        "es": "Una heredera y un aprendiz de zapatero fundaron una familia a pesar de la presión de sus conocidos.",
+        "en": "An heiress and a shoemaker's apprentice started a family despite pressure from people they knew."
+      },
+      {
+        "es": "Mar y Ana venían de familias que ni siquiera hablaban el mismo idioma. Las dos decidieron aprenderlo.",
+        "en": "Mar and Ana came from families who didn't even speak the same language. They both decided to learn each other's."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Mi familia cuenta hectáreas antes de invitarte a cenar. A mí me basta con que me hagas reír mientras recogemos las aceitunas. ¿Qué les digo?",
+        "en": "My family counts your acres before inviting you for dinner. I only need someone who makes me laugh while we pick olives. What should I tell them?"
+      },
+      {
+        "es": "Una de las novias trabaja en el campo. La otra tiene un palacio que da sombra a medio valle. En la boda, las dos familias se sentaron en el mismo banco.",
+        "en": "One bride works in the fields. The other has a palace that shades half the valley. At the wedding, both families sat on the same bench."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Las parejas solo pueden entenderse si han crecido de la misma manera.",
+        "en": "A couple can only understand one another if they grew up the same way."
+      },
+      {
+        "es": "El amor hace que cada defecto parezca una virtud.",
+        "en": "Love makes every flaw look like a strength."
+      },
+      {
+        "es": "Es prudente esperar a que toda la familia apruebe una relación.",
+        "en": "It's wise to wait for the whole family to approve a relationship."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 9,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": []
+    }
+  },
+  {
+    "id": "escribano",
+    "expression": "El mejor escribano echa un borrón",
+    "literal": "The best scribe makes an ink blot.",
+    "meaning": "Even the most skilled person makes mistakes sometimes.",
+    "equivalent": "Even Homer nods.",
+    "explanation": "Hasta quien sabe mucho se equivoca de vez en cuando. Un fallo no borra su habilidad.",
+    "region": "alba",
+    "difficulty": 2,
+    "categories": [
+      "aprendizaje",
+      "errores"
+    ],
+    "usage": "Poco usado según el Refranero multilingüe. Escribano es alguien cuyo oficio requiere escribir con cuidado.",
+    "regionalUsage": "El Refranero registra «se le va la pluma» en Argentina y Perú y «a cualquier maestro» en Cuba.",
+    "uncertainty": null,
+    "variants": [
+      "Al mejor escribano le sale un borrón",
+      "Al mejor escribano se le va la pluma",
+      "A cualquier maestro se le va un borrón"
+    ],
+    "examples": [
+      {
+        "es": "La campeona perdió una partida por mover la pieza equivocada.",
+        "en": "The champion lost a match after moving the wrong piece."
+      },
+      {
+        "es": "El músico llevaba veinte años tocando cuando se saltó el segundo verso en un concierto.",
+        "en": "The musician had played for twenty years when he skipped the second verse at a concert."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Soy la escribana del pueblo desde hace quince años. Hoy he puesto el sello del panadero en el permiso del alcalde. Mira, con un poco de tinta... no, eso lo empeora.",
+        "en": "I've been the village scribe for fifteen years. Today I put the baker's seal on the mayor's permit. Watch, with a little ink... no, that makes it worse."
+      },
+      {
+        "es": "Me llamaron porque soy quien mejor toca la campana. En el primer toque confundí el anuncio de boda con la llamada a cenar. Acudió todo el pueblo, eso sí.",
+        "en": "They called me because I'm the best at ringing the bell. On my first peal I mixed up the wedding announcement with the call to supper. I did get the whole village here."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Los descuidos son una señal de que hace falta cambiar de oficio.",
+        "en": "A slip is a sign you should change careers."
+      },
+      {
+        "es": "Conviene corregir cada detalle antes de empezar un trabajo.",
+        "en": "Every detail should be corrected before work begins."
+      },
+      {
+        "es": "La mejor forma de aprender es trabajar sin ayuda.",
+        "en": "The best way to learn is to work on your own."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 10,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Lng=0&Par=58631"
+      ]
+    }
+  },
+  {
+    "id": "tiempo",
+    "expression": "El tiempo todo lo cura",
+    "literal": "Time cures everything.",
+    "meaning": "The pain of a loss or disappointment often eases with time.",
+    "equivalent": "Time heals all wounds.",
+    "explanation": "Al pasar los días, lo que antes nos dolía mucho puede ir doliendo menos.",
+    "region": "sierra",
+    "difficulty": 1,
+    "categories": [
+      "pérdida",
+      "recuperación"
+    ],
+    "usage": "Consuelo tradicional. El sentido figurado se refiere al dolor y no a una cura médica.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [
+      "El tiempo todo lo sana",
+      "El tiempo lo cura todo"
+    ],
+    "examples": [
+      {
+        "es": "Tras la ruptura, Diego tardó meses en volver a disfrutar de sus paseos con amigos.",
+        "en": "After the breakup, Diego took months to enjoy walking with friends again."
+      },
+      {
+        "es": "El equipo dejó de hablar del partido perdido con rabia y empezó a recordarlo con calma.",
+        "en": "The team went from bitter talk about the lost game to remembering it calmly."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Ayer sonó la canción que tocaba mi madre. Por primera vez desde que murió pude tararearla sin llorar enseguida. Aún la echo de menos.",
+        "en": "Yesterday the song my mother used to play came on. For the first time since she died, I could hum it without crying right away. I still miss her."
+      },
+      {
+        "es": "Durante semanas guardé la taza de mi amiga en un cajón. Hoy la usé para el desayuno y pude recordar una de sus historias sin romper a llorar.",
+        "en": "For weeks I kept my friend's cup in a drawer. I used it at breakfast today and remembered one of her stories without bursting into tears."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Para superar una pérdida hay que trabajar más deprisa.",
+        "en": "Getting over a loss requires working faster."
+      },
+      {
+        "es": "El pasado se olvida mejor si nunca se menciona.",
+        "en": "The past is easier to forget if it's never mentioned."
+      },
+      {
+        "es": "Las personas fuertes se recuperan de inmediato.",
+        "en": "Strong people recover straight away."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 11,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": []
+    }
+  },
+  {
+    "id": "garibay",
+    "expression": "Estar como el alma de Garibay",
+    "literal": "To be like Garibay's soul.",
+    "meaning": "To be unsettled, suspended between alternatives or without a place to belong.",
+    "equivalent": "To be in limbo.",
+    "explanation": "Describe a alguien que anda sin sitio fijo o que se queda entre dos posibilidades sin resolverse.",
+    "region": "castillo",
+    "difficulty": 3,
+    "categories": [
+      "incertidumbre",
+      "destierro"
+    ],
+    "usage": "Locución histórica. Su lectura necesita contexto.",
+    "regionalUsage": "Documentada en textos peninsulares, entre ellos la tradición literaria de Quevedo.",
+    "uncertainty": "La fuente inglesa destaca la vacilación. Las fuentes literarias también registran la falta de lugar fijo o de pertenencia. La historia del fantasma es tradición, no dato verificable.",
+    "variants": [
+      "Estar en el aire como el alma de Garibay"
+    ],
+    "examples": [
+      {
+        "es": "La escuela aún no sabía si mudaba la biblioteca o la cerraba, y las cajas seguían por todos los pasillos.",
+        "en": "The school still hadn't decided whether to move or close the library, and boxes lined the halls."
+      },
+      {
+        "es": "Ninguno de los dos grupos se hacía cargo de Rosa y ella seguía sin mesa.",
+        "en": "Neither group took Rosa on, so she still didn't have a desk."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Me mandan de la torre al archivo, y del archivo otra vez a la torre. Ni me dan una llave ni me quitan el cargo. ¿Cómo se llama quedarse entre dos puertas?",
+        "en": "They send me from the tower to the archives and from the archives back to the tower. No key, and they won't take away my title either. What do you call being stuck between two doors?"
+      },
+      {
+        "es": "Mi permiso acaba en el patio. El del otro guardia empieza en la biblioteca. Llevo toda la tarde en el rellano, sin saber a cuál de los dos sitios pertenezco.",
+        "en": "My permit ends at the courtyard. The other guard's begins at the library. I've spent all afternoon on the landing, unsure where I belong."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Ir de un lado a otro para esquivar a propósito una responsabilidad.",
+        "en": "Moving around to deliberately dodge a responsibility."
+      },
+      {
+        "es": "Recibir una visita inesperada de alguien a quien se daba por muerto.",
+        "en": "Receiving an unexpected visit from someone presumed dead."
+      },
+      {
+        "es": "Cambiar de casa para buscar voluntariamente una aventura.",
+        "en": "Moving house to seek an adventure of your own choosing."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 12,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://temporalweb.asale.org/tdhle/alma"
+      ]
+    }
+  },
+  {
+    "id": "avaricia",
+    "expression": "La avaricia rompe el saco",
+    "literal": "Greed bursts the sack.",
+    "meaning": "Trying to get too much can make you lose what you already stand to gain.",
+    "equivalent": "Don't kill the goose that lays the golden eggs.",
+    "explanation": "Si intentas sacar más y más provecho, puedes acabar perdiendo incluso lo que ya tenías.",
+    "region": "mercado",
+    "difficulty": 1,
+    "categories": [
+      "codicia",
+      "negociación"
+    ],
+    "usage": "Se usa como advertencia frente a la ganancia excesiva.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [
+      "La codicia rompe el saco"
+    ],
+    "examples": [
+      {
+        "es": "Subieron tanto el precio del alquiler durante la fiesta que nadie reservó el local.",
+        "en": "They raised the rent so high for the festival that nobody booked the hall."
+      },
+      {
+        "es": "Tomás aceptó más pedidos de los que podía entregar y perdió a dos clientes habituales.",
+        "en": "Tomás took on more orders than he could fill and lost two regular customers."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Cambié el café bueno por uno barato para quedarme con más monedas. Pensé que no se notaría. Esta mañana hasta mi mejor cliente volvió a devolverme la bolsa.",
+        "en": "I switched to cheap coffee to keep more money. I thought nobody would notice. This morning even my best customer brought back the bag."
+      },
+      {
+        "es": "Me ofrecieron un precio justo por seis telas. Retuve cuatro para forzar una subida, y la compradora encargó las seis a otro puesto.",
+        "en": "Someone offered a fair price for six lengths of cloth. I held four back to drive the price up, and the buyer ordered all six from another stall."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Todo negocio fracasa si intenta ahorrar algún coste.",
+        "en": "A business fails whenever it tries to save money."
+      },
+      {
+        "es": "Un cliente leal nunca se fija en la calidad.",
+        "en": "A loyal customer never looks at quality."
+      },
+      {
+        "es": "Hay que guardar todas las ganancias para tiempos difíciles.",
+        "en": "You should set aside every profit for hard times."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 13,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": []
+    }
+  },
+  {
+    "id": "cara",
+    "expression": "La cara es el espejo del alma",
+    "literal": "The face is the mirror of the soul.",
+    "meaning": "Facial expression can reveal what someone feels inside.",
+    "equivalent": null,
+    "explanation": "La expresión de la cara puede mostrar una emoción aunque la persona no diga nada.",
+    "region": "mascaras",
+    "difficulty": 1,
+    "categories": [
+      "emociones",
+      "apariencias"
+    ],
+    "usage": "Suele aludir a gestos que expresan un estado de ánimo. No autoriza a juzgar el carácter por los rasgos físicos.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [
+      "La cara es espejo del alma"
+    ],
+    "examples": [
+      {
+        "es": "Al ver la sonrisa de Eva antes de leer el mensaje, supimos que tenía buenas noticias.",
+        "en": "Eva's smile told us her news was good before she read the message aloud."
+      },
+      {
+        "es": "Nico decía estar tranquilo, pero apretaba los labios mientras esperaba el resultado.",
+        "en": "Nico claimed he was calm, but pressed his lips together as he waited for the outcome."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "La actriz dice que el papel le da igual. Lleva media hora intentando que no se le vea la sonrisa cada vez que mira el reparto. ¿Qué dirías tú?",
+        "en": "The actor says she doesn't care about the role. She's spent half an hour trying not to smile whenever she looks at the cast list. What would you say?"
+      },
+      {
+        "es": "La maestra de máscaras ha dicho que no le preocupa el desfile. ¿Tú también has visto cómo se le frunce el entrecejo cada vez que menciono la lluvia?",
+        "en": "The mask maker says she's not worried about the parade. Have you also noticed how her brow creases every time I mention rain?"
+      }
+    ],
+    "distractors": [
+      {
+        "es": "La belleza es una prueba de que alguien es de fiar.",
+        "en": "Beauty proves a person can be trusted."
+      },
+      {
+        "es": "Las personas deben sonreír para que todo les salga bien.",
+        "en": "People must smile for things to go well."
+      },
+      {
+        "es": "El silencio demuestra que alguien no siente nada.",
+        "en": "Silence proves someone feels nothing."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 14,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://www.riverreporter.com/stories/the-eyes-have-it,41189"
+      ]
+    }
+  },
+  {
+    "id": "diligencia",
+    "expression": "La diligencia es la madre de la buena ventura",
+    "literal": "Diligence is the mother of good fortune.",
+    "meaning": "Taking timely, careful action helps create the conditions for success.",
+    "equivalent": "Fortune favors the prepared.",
+    "explanation": "Hacer a tiempo lo que hace falta aumenta las posibilidades de que algo salga bien.",
+    "region": "puerto",
+    "difficulty": 3,
+    "categories": [
+      "esfuerzo",
+      "fortuna"
+    ],
+    "usage": "Refrán literario. Buena ventura significa fortuna o un buen resultado.",
+    "regionalUsage": "Documentado en el Quijote.",
+    "uncertainty": null,
+    "variants": [
+      "La diligencia es madre de buena ventura"
+    ],
+    "examples": [
+      {
+        "es": "Celso revisó las velas cada semana. Fue el único que pudo salir cuando despejó.",
+        "en": "Celso checked the sails every week. He was the only one able to leave when the weather cleared."
+      },
+      {
+        "es": "Marta preparó sus documentos con tiempo y pudo solicitar la beca en cuanto se abrió el plazo.",
+        "en": "Marta readied her documents early and could apply for the grant as soon as applications opened."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "El dueño del barco me llama afortunada. No me vio remendar la lona todas las noches. Cuando abrió la bocana, mi vela ya estaba lista.",
+        "en": "The boat owner calls me lucky. He didn't see me mend the canvas every night. When the harbor passage opened, my sail was ready."
+      },
+      {
+        "es": "Antes de que anunciaran la regata, Yago ya había medido la cuerda y revisado los remos. Ahora todos le felicitan por la suerte de estar listo.",
+        "en": "Before they announced the regatta, Yago had measured his rope and checked his oars. Everyone's congratulating him now on his luck at being ready."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "El éxito corresponde siempre al que improvisa mejor.",
+        "en": "Success always belongs to the best improviser."
+      },
+      {
+        "es": "Madrugar puede acelerar cualquier cosa.",
+        "en": "Waking early can speed anything up."
+      },
+      {
+        "es": "Hay que esperar sin prepararse hasta que aparezca la oportunidad.",
+        "en": "Do nothing until an opportunity appears."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 15,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Lng=0&Par=58851"
+      ]
+    }
+  },
+  {
+    "id": "fe",
+    "expression": "La fe mueve montañas",
+    "literal": "Faith moves mountains.",
+    "meaning": "Powerful faith or confidence can help people persist through daunting obstacles.",
+    "equivalent": "Faith can move mountains.",
+    "explanation": "La fe o la confianza dan fuerzas para seguir cuando algo parece demasiado difícil.",
+    "region": "sierra",
+    "difficulty": 1,
+    "categories": [
+      "confianza",
+      "perseverancia"
+    ],
+    "usage": "Tiene resonancia bíblica. También se emplea con sentido secular para expresar confianza.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [
+      "La fe puede mover montañas"
+    ],
+    "examples": [
+      {
+        "es": "Los vecinos creían que el teatro se podía salvar y siguieron arreglándolo durante meses.",
+        "en": "The neighbors believed they could save the theater and spent months fixing it up."
+      },
+      {
+        "es": "Rocío animó al grupo a mantener la esperanza cuando parecía imposible terminar el trayecto.",
+        "en": "Rocío encouraged the group to hold on to hope when finishing the journey seemed impossible."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Al principio nadie creyó que pudiéramos recuperar el camino. Lo dije tantas veces que terminaron viniendo seis vecinos, y aquí están los seis con sus palas.",
+        "en": "At first nobody thought we could reclaim the path. I kept saying we could until six neighbors came, and here they are with their shovels."
+      },
+      {
+        "es": "Cuando propuse levantar un refugio todos se rieron. Volví a dibujar los planos, busqué manos y dejé una piedra en el solar cada día. Ya estamos poniendo el tejado.",
+        "en": "When I suggested building a shelter, everyone laughed. I redrew the plans, found willing hands, and put a stone on the site every day. We're already putting up the roof."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "La esperanza hace innecesarios el trabajo y la preparación.",
+        "en": "Hope makes work and preparation unnecessary."
+      },
+      {
+        "es": "Hay que abandonar una tarea cuando cuesta demasiado.",
+        "en": "You should quit a task when it gets too hard."
+      },
+      {
+        "es": "El éxito vale más cuando nadie lo comparte.",
+        "en": "Success is worth more when nobody shares it."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 16,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": []
+    }
+  },
+  {
+    "id": "palabra",
+    "expression": "La mejor palabra siempre es la que queda por decir",
+    "literal": "The best word is always the one still left to say.",
+    "meaning": "It is often wiser to withhold an unnecessary or hurtful remark.",
+    "equivalent": "Silence is golden.",
+    "explanation": "Si un comentario no aporta nada y puede hacer daño, muchas veces es mejor guardárselo.",
+    "region": "bosque",
+    "difficulty": 2,
+    "categories": [
+      "discreción",
+      "conversación"
+    ],
+    "usage": "Tradicional. Resulta útil al hablar de tacto o de intervenir solo cuando conviene.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [
+      "La mejor palabra es la que no se habla"
+    ],
+    "examples": [
+      {
+        "es": "La profesora estuvo a punto de repetir un rumor y decidió guardar silencio.",
+        "en": "The teacher almost repeated a rumor and decided to stay silent."
+      },
+      {
+        "es": "En plena discusión, Ramón se tragó un comentario que habría humillado a su amiga.",
+        "en": "During an argument, Ramón swallowed a remark that would have humiliated his friend."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Mi aprendiz rompió la taza que más quería. Le iba a decir que siempre estropea todo, pero ya viene con pegamento y cara de funeral.",
+        "en": "My apprentice broke my favorite cup. I nearly told them they ruin everything, but here they come with glue and a face like a funeral."
+      },
+      {
+        "es": "Casi le dije a la guía que el camino nos habría salido mejor sin ella. Luego vi que se había quedado atrás para ayudar al niño del tobillo torcido.",
+        "en": "I nearly told the guide we'd have done better without her. Then I saw she'd stayed behind to help the child with the twisted ankle."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Si eliges unas palabras elegantes, no importa lo que digas.",
+        "en": "Elegant words make it immaterial what you actually say."
+      },
+      {
+        "es": "Siempre hay que dar la última palabra a quien inició la discusión.",
+        "en": "The person who started the argument should always have the last word."
+      },
+      {
+        "es": "Los comentarios duros ayudan cuando se hacen delante de todos.",
+        "en": "Harsh comments help when made in front of everyone."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 17,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Lng=0&Par=58159"
+      ]
+    }
+  },
+  {
+    "id": "gallina",
+    "expression": "La peor gallina es la que más cacarea",
+    "literal": "The worst hen is the one that clucks most.",
+    "meaning": "The person who boasts loudest is sometimes the least accomplished.",
+    "equivalent": "Empty vessels make the most noise.",
+    "explanation": "Quien más presume de sus habilidades puede ser quien menos demuestra con hechos.",
+    "region": "mascaras",
+    "difficulty": 2,
+    "categories": [
+      "presunción",
+      "apariencias"
+    ],
+    "usage": "Tradicional, empleado para criticar la fanfarronería.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [],
+    "examples": [
+      {
+        "es": "Mauro habló toda la tarde de su puntería y no acertó ni una vez cuando le tocó.",
+        "en": "Mauro talked about his aim all afternoon and missed every shot when his turn came."
+      },
+      {
+        "es": "La decoradora callada terminó tres carteles mientras su compañero se presentaba como un genio.",
+        "en": "The quiet decorator finished three signs while her colleague introduced himself as a genius."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Ese chico lleva toda la feria pregonando que sus máscaras son las mejores. Dos clientes se las han probado y en las dos tenía los ojos dibujados en la nuca.",
+        "en": "That boy has spent the whole fair shouting that his masks are the best. Two customers tried them on and both found the eyes painted on the back."
+      },
+      {
+        "es": "La concursante que dijo que podía hacer un traje en diez minutos tardó media hora en enhebrar la aguja. Su vecina, que no dijo nada, ya estaba cosiendo el dobladillo.",
+        "en": "The contestant who claimed she could make an outfit in ten minutes took half an hour to thread the needle. Her quiet neighbor was already sewing the hem."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Hablar en público es una habilidad que solo poseen los mejores.",
+        "en": "Only the most skilled people can speak in public."
+      },
+      {
+        "es": "El silencio siempre revela falta de talento.",
+        "en": "Silence always reveals a lack of talent."
+      },
+      {
+        "es": "Conviene elegir a quien dé la explicación más larga.",
+        "en": "It is wise to choose whoever gives the longest explanation."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 18,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": []
+    }
+  },
+  {
+    "id": "sangre",
+    "expression": "La sangre sin fuego hierve",
+    "literal": "Blood boils without fire.",
+    "meaning": "The ties of kinship can stir intense feeling and loyalty without prompting.",
+    "equivalent": "Blood is thicker than water.",
+    "explanation": "Los lazos de familia pueden despertar un cariño o una preocupación muy fuerte.",
+    "region": "valle",
+    "difficulty": 3,
+    "categories": [
+      "familia",
+      "afecto"
+    ],
+    "usage": "Tradicional e histórico. La imagen refiere al parentesco.",
+    "regionalUsage": "Atestiguado en el refranero castellano histórico.",
+    "uncertainty": null,
+    "variants": [],
+    "examples": [
+      {
+        "es": "Dos primos que apenas se llamaban se reunieron la misma noche al saber que su tía necesitaba ayuda.",
+        "en": "Cousins who rarely called each other met that very night when they heard their aunt needed help."
+      },
+      {
+        "es": "Berta nunca se llevaba bien con su hermano, pero lo fue a buscar en cuanto supo que estaba en apuros.",
+        "en": "Berta rarely got along with her brother, but went after him as soon as she heard he was in trouble."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Llevamos meses sin hablarnos mi hermano y yo. Hoy han dicho que no volvió de la colina, y ya ves, las botas puestas antes de saber dónde buscar.",
+        "en": "My brother and I haven't spoken in months. Today they said he hadn't returned from the hill, and here I am with my boots on before I even know where to look."
+      },
+      {
+        "es": "No veía a mi tío desde que vendió la casa. Cuando me llamó para decir que lo operaban, me descubrí preguntando por el primer autobús.",
+        "en": "I hadn't seen my uncle since he sold the house. When he called to say he was having surgery, I found myself asking about the first bus."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Los parientes se llevan siempre bien.",
+        "en": "Relatives always get along."
+      },
+      {
+        "es": "El enfado se contagia a todos los que lo ven.",
+        "en": "Anger spreads to everyone who sees it."
+      },
+      {
+        "es": "Siempre es mejor pedir ayuda a alguien desconocido.",
+        "en": "It is always better to ask a stranger for help."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 19,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://cvc.cervantes.es/lengua/biblioteca_fraseologica/r1_cantera/paremias_10.htm"
+      ]
+    }
+  },
+  {
+    "id": "suerte",
+    "expression": "La suerte está echada",
+    "literal": "Fate has been cast.",
+    "meaning": "The decisive step has already been taken, and the outcome is now beyond recall.",
+    "equivalent": "The die is cast.",
+    "explanation": "La decisión ya se tomó y no se puede retroceder. Ahora queda ver qué pasa.",
+    "region": "puerto",
+    "difficulty": 2,
+    "categories": [
+      "destino",
+      "decisión"
+    ],
+    "usage": "Fórmula para después de una decisión irreversible, incluso fuera de una situación de peligro.",
+    "regionalUsage": null,
+    "uncertainty": "La atribución histórica a Julio César llega por testimonios antiguos con versiones distintas.",
+    "variants": [],
+    "examples": [
+      {
+        "es": "Las solicitudes ya salieron hacia el jurado y no aceptaban más cambios.",
+        "en": "The applications had already gone to the judges, and changes were closed."
+      },
+      {
+        "es": "Soltaron las amarras y la corriente se llevó el bote, así que ya no podían decidir quedarse.",
+        "en": "They untied the boat and the current carried it away, so staying was no longer an option."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "La boya lleva nuestro mensaje. Ya dobló el espigón; ni el mejor nadador podría traerlo de vuelta. Bueno. Veremos si responde la otra orilla.",
+        "en": "Our message is on the buoy. It's already rounded the breakwater; even the best swimmer couldn't get it back. Well. We'll see if the far shore responds."
+      },
+      {
+        "es": "La compuerta acaba de abrirse. El bote ya está en el canal y no se puede cambiar el rumbo hasta la bahía. ¿Qué se dice cuando ya no podemos volver atrás?",
+        "en": "The lock has just opened. The boat's in the canal and can't change course until the bay. What do we say once there's no going back?"
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Quien ensaya bastante puede predecir cualquier resultado.",
+        "en": "With enough practice anybody can predict the outcome."
+      },
+      {
+        "es": "Nunca tomes una decisión antes de tenerlo todo claro.",
+        "en": "Never make a decision until you are certain of everything."
+      },
+      {
+        "es": "Se puede deshacer cualquier decisión antes de que la anuncien.",
+        "en": "Any decision can be undone before it is announced."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 20,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": []
+    }
+  },
+  {
+    "id": "rosas",
+    "expression": "La vida no es un camino de rosas",
+    "literal": "Life is not a path of roses.",
+    "meaning": "Difficulties are a normal part of life.",
+    "equivalent": "Life isn't a bed of roses.",
+    "explanation": "Vivir trae momentos difíciles, incluso cuando hacemos las cosas bien.",
+    "region": "sierra",
+    "difficulty": 1,
+    "categories": [
+      "dificultad",
+      "resiliencia"
+    ],
+    "usage": "Tradicional. La imagen suele servir para poner en perspectiva dificultades ordinarias.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [],
+    "examples": [
+      {
+        "es": "El primer mes del nuevo trabajo fue duro aunque Alicia llevaba tiempo deseándolo.",
+        "en": "The first month at the new job was tough even though Alicia had wanted it for a long time."
+      },
+      {
+        "es": "La mudanza les dio más espacio y también un montón de problemas que resolver.",
+        "en": "The move gave them more room and a pile of problems to sort out."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Creía que me pasaría los días pintando paisajes. También hay goteras, pinceles que no llegan y una clienta que quiere el cielo cuadrado.",
+        "en": "I thought I'd spend my days painting landscapes. There are leaks, brushes that never arrive, and a client who wants a square sky."
+      },
+      {
+        "es": "Hemos pasado todo el verano esperando el sendero nuevo. El primer día duró despejado hasta el mediodía; luego llegó el barro. Habrá que llevar botas.",
+        "en": "We've waited all summer for the new trail. On day one it stayed clear until noon; then came the mud. We'll need boots."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Un trabajo agradable nunca se vuelve difícil.",
+        "en": "Enjoyable work never gets hard."
+      },
+      {
+        "es": "Una mala experiencia es señal de que todos tus planes fallarán.",
+        "en": "One bad experience means all your plans will fail."
+      },
+      {
+        "es": "Las dificultades solo aparecen cuando has elegido mal.",
+        "en": "Difficulties only happen when you've made a bad choice."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 21,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": []
+    }
+  },
+  {
+    "id": "burlas",
+    "expression": "Las burlas se vuelven veras",
+    "literal": "Jests turn into serious matters.",
+    "meaning": "Something said or done in jest can have real consequences.",
+    "equivalent": null,
+    "explanation": "Una broma puede acabar provocando un problema de verdad. Conviene pensar a quién puede afectar.",
+    "region": "mascaras",
+    "difficulty": 2,
+    "categories": [
+      "humor",
+      "responsabilidad"
+    ],
+    "usage": "En desuso según el Refranero multilingüe. Veras alude a lo que ocurre en serio.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [
+      "Las burlas se vuelven en veras",
+      "A las burlas, así ve a ellas que no te salgan a veras"
+    ],
+    "examples": [
+      {
+        "es": "Felipe bromeó sobre aplazar la reunión y media oficina acabó cambiando su horario.",
+        "en": "Felipe joked about postponing the meeting, and half the office ended up changing their schedules."
+      },
+      {
+        "es": "Dos primos se pusieron motes por diversión hasta que uno dejó de ir a jugar con los demás.",
+        "en": "Two cousins teased each other until one stopped joining the others to play."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Por hacer gracia, puse un cartel que decía que el concurso de narices se había cancelado. Resulta que la mitad del pueblo ya se ha ido a casa.",
+        "en": "For a laugh, I put up a sign saying the nose contest was canceled. Now it turns out half the village has gone home."
+      },
+      {
+        "es": "Imité al portero diciendo que había que pagar por entrar al baile. Me reí hasta que vi a mi primo enviando a casa a quienes no tenían monedas.",
+        "en": "I did an imitation of the doorman charging admission to the dance. I laughed until I saw my cousin sending anyone without coins home."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Los mejores chistes revelan secretos de verdad.",
+        "en": "The best jokes reveal real secrets."
+      },
+      {
+        "es": "Si algo se dice riendo, los demás nunca lo toman en serio.",
+        "en": "If something is said laughing, others never take it seriously."
+      },
+      {
+        "es": "En una fiesta todo el mundo debe aprender a aceptar cualquier burla.",
+        "en": "At a party everyone must learn to take any joke."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 22,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Lng=0&Par=58927",
+        "https://cvc.cervantes.es/literatura/clasicos/quijote/edicion/parte2/cap49/default.htm"
+      ]
+    }
+  },
+  {
+    "id": "desgracias",
+    "expression": "Las desgracias nunca vienen solas",
+    "literal": "Misfortunes never come alone.",
+    "meaning": "Misfortunes often seem to arrive several at a time.",
+    "equivalent": "When it rains, it pours.",
+    "explanation": "Se dice cuando varios problemas pasan a la vez o uno detrás de otro.",
+    "region": "sierra",
+    "difficulty": 2,
+    "categories": [
+      "adversidad",
+      "imprevistos"
+    ],
+    "usage": "Vigente como reacción ante varios contratiempos seguidos.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [
+      "Una desgracia nunca viene sola"
+    ],
+    "examples": [
+      {
+        "es": "El tren se canceló justo el día que a Susana se le estropeó el coche y perdió el teléfono.",
+        "en": "The train was canceled on the very day Susana's car broke down and she lost her phone."
+      },
+      {
+        "es": "Esa mañana se cortó la luz y la nevera empezó a gotear. La semana anterior también se había roto la lavadora.",
+        "en": "The power went out and the fridge started leaking that morning. The washing machine had broken the week before."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "La mula perdió una herradura. Luego me cayó un saco de harina encima. Y dime que eso que oigo no es el puente. Hoy parece que todo se ha puesto de acuerdo.",
+        "en": "The mule lost a shoe. Then a sack of flour landed on me. And please tell me that sound isn't the bridge. Everything's decided to go wrong today."
+      },
+      {
+        "es": "Se fue la luz, se agotó la batería de la radio y por el agujero del tejado entró la única nube cargada de toda la cordillera.",
+        "en": "The lights went out, the radio battery died, and the only rain cloud in the entire mountain range emptied itself through the hole in the roof."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Un problema aislado merece tanta atención como cuatro juntos.",
+        "en": "One isolated problem deserves as much attention as four at once."
+      },
+      {
+        "es": "Después de un golpe de mala suerte es seguro que llegará uno bueno.",
+        "en": "A stroke of good luck is guaranteed after a bad one."
+      },
+      {
+        "es": "Cuando falla una cosa, siempre es culpa de una decisión anterior.",
+        "en": "When something goes wrong, it is always due to an earlier choice."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 23,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": []
+    }
+  },
+  {
+    "id": "comido",
+    "expression": "Lo comido es lo seguro",
+    "literal": "What has been eaten is what is certain.",
+    "meaning": "When one offer is real and the other uncertain, there is a reason to take the sure thing.",
+    "equivalent": "A bird in the hand is worth two in the bush.",
+    "explanation": "Es mejor contar con lo que ya tienes que confiar en una recompensa que quizá nunca llegue.",
+    "region": "mercado",
+    "difficulty": 2,
+    "categories": [
+      "seguridad",
+      "decisión"
+    ],
+    "usage": "Fórmula coloquial de preferencia por un beneficio disponible.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [
+      "Lo comido, lo seguro"
+    ],
+    "examples": [
+      {
+        "es": "Lidia aceptó el billete confirmado en lugar de esperar un asiento de última hora.",
+        "en": "Lidia took the confirmed ticket instead of waiting for a standby seat."
+      },
+      {
+        "es": "Pablo prefirió cobrar al terminar el trabajo a esperar una bonificación poco clara.",
+        "en": "Pablo preferred payment at the end of the job to waiting for a vague bonus."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "La posadera me ofrece seis monedas ahora. El forastero promete nueve dentro de un mes, si vuelve a pasar por aquí. Tengo que pagar el trigo hoy.",
+        "en": "The innkeeper offers me six coins now. The traveler promises nine in a month if he comes back this way. I have to pay for wheat today."
+      },
+      {
+        "es": "Me ofrecen una cesta de fruta que puedo llevarme ahora o un cajón más grande si avanza la cosecha. Para la cena de hoy, yo ya sé cuál elegiría.",
+        "en": "They offered me a basket of fruit I can take now or a larger crate if the harvest goes well. For tonight's dinner, I know which I'd choose."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Para ganar más hay que elegir siempre la oferta que suena mejor.",
+        "en": "To earn more, always choose the offer that sounds best."
+      },
+      {
+        "es": "Siempre conviene guardar la comida para el final del día.",
+        "en": "It's always worth saving food until the end of the day."
+      },
+      {
+        "es": "Una promesa vale más que una paga modesta.",
+        "en": "A promise is worth more than modest payment."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 24,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": []
+    }
+  },
+  {
+    "id": "anos",
+    "expression": "Los años no pasan en balde",
+    "literal": "The years do not pass in vain.",
+    "meaning": "Time leaves its mark, especially on the body as people grow older.",
+    "equivalent": "The years take their toll.",
+    "explanation": "El paso del tiempo deja huellas. Una tarea puede costarnos más ahora que hace años.",
+    "region": "castillo",
+    "difficulty": 2,
+    "categories": [
+      "envejecimiento",
+      "tiempo"
+    ],
+    "usage": "Tradicional. En el contexto de esta fuente suele aludir al desgaste de los años.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [
+      "Los años no pasan en vano"
+    ],
+    "examples": [
+      {
+        "es": "Después de décadas trabajando de pie, Gabriel empezó a necesitar pausas en las jornadas largas.",
+        "en": "After decades of standing at work, Gabriel began to need breaks during long shifts."
+      },
+      {
+        "es": "Su abuelo tardó el doble en subir al mirador que cuando era joven.",
+        "en": "Her grandfather took twice as long to climb to the lookout as he did in his youth."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "De joven subía de dos en dos a tocar la campana; ahora le pongo un cojín al descanso de cada tramo. Todavía llego antes de las doce.",
+        "en": "As a young man I climbed two steps at a time to ring the bell; now I put a cushion at every landing. I still make it before noon."
+      },
+      {
+        "es": "La bisagra del portón todavía funciona. Claro que lleva cuarenta inviernos y ahora gime aun cuando solo la empuja el viento.",
+        "en": "The gate hinge still works. Of course, after forty winters it groans even when the wind alone pushes it."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Quien pierde condición física ya no puede enseñar nada.",
+        "en": "Someone who loses physical fitness can no longer teach anything."
+      },
+      {
+        "es": "La experiencia impide cometer errores.",
+        "en": "Experience prevents all mistakes."
+      },
+      {
+        "es": "Una persona joven debe acabar cada tarea más deprisa que otra mayor.",
+        "en": "A young person should finish every task faster than an older one."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 25,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": []
+    }
+  },
+  {
+    "id": "arboles",
+    "expression": "Los árboles no dejan ver el bosque",
+    "literal": "The trees do not let you see the forest.",
+    "meaning": "Focusing on individual details can obscure the larger situation.",
+    "equivalent": "You can't see the forest for the trees.",
+    "explanation": "Si te fijas demasiado en cosas pequeñas, puedes perder de vista el conjunto.",
+    "region": "bosque",
+    "difficulty": 2,
+    "categories": [
+      "perspectiva",
+      "atención"
+    ],
+    "usage": "Imagen reconocible en español e inglés.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [
+      "Los árboles no te dejan ver el bosque",
+      "Los árboles no nos dejan ver el bosque"
+    ],
+    "examples": [
+      {
+        "es": "Clara se concentró tanto en el tamaño de las letras que no vio que el cartel daba la fecha equivocada.",
+        "en": "Clara was so focused on the size of the letters that she didn't notice the sign gave the wrong date."
+      },
+      {
+        "es": "El comité discutió un gasto mínimo e ignoró que el proyecto entero había dejado de ser viable.",
+        "en": "The committee debated one tiny expense and overlooked that the whole project was no longer viable."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Llevo horas clasificando hojas por su forma. El mapa no me sirve porque todavía no he marcado el río ni las dos montañas. He perdido el norte, literalmente.",
+        "en": "I've spent hours sorting leaves by shape. The map is useless because I haven't drawn the river or the two mountains yet. I've literally lost my bearings."
+      },
+      {
+        "es": "Nos pasamos la tarde contando tablillas para el puente. Al terminar, nadie había mirado si quedaba un camino al otro lado.",
+        "en": "We spent the afternoon counting boards for the bridge. When we were done, nobody had checked whether there was still a path on the other side."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Solo podemos entender un problema si revisamos cada detalle antes de empezar.",
+        "en": "We can only understand a problem by checking every detail before starting."
+      },
+      {
+        "es": "Los detalles no tienen importancia en ningún trabajo.",
+        "en": "Details don't matter in any work."
+      },
+      {
+        "es": "La mejor solución a un desacuerdo es dejarlo hasta mañana.",
+        "en": "The best way to settle a disagreement is to leave it until tomorrow."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 26,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": []
+    }
+  },
+  {
+    "id": "celos",
+    "expression": "Los celos son malos consejeros",
+    "literal": "Jealousy gives bad advice.",
+    "meaning": "Jealousy can distort judgment and prompt hasty decisions.",
+    "equivalent": null,
+    "explanation": "Los celos hacen que imaginemos cosas sin pruebas y que actuemos de una forma que luego lamentamos.",
+    "region": "valle",
+    "difficulty": 1,
+    "categories": [
+      "celos",
+      "juicio"
+    ],
+    "usage": "Advertencia aplicable a relaciones, amistades y rivalidad.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [],
+    "examples": [
+      {
+        "es": "Joel se enfadó porque su amiga no respondió y supuso que prefería a otro grupo. En realidad estaba trabajando.",
+        "en": "Joel was angry when his friend didn't reply and assumed she preferred another group. In fact she was at work."
+      },
+      {
+        "es": "Mar quiso enfrentarse a su pareja por una foto antes de preguntar qué había ocurrido.",
+        "en": "Mar nearly confronted her partner over a photo before asking what had happened."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Vi a mi mejor amigo llevarle una taza a la nueva violinista. Iba a devolverle la llave de su casa, hasta que me contó que ella se había quemado la mano.",
+        "en": "I saw my best friend take a cup over to the new violinist. I was going to return his spare key until he told me she'd burned her hand."
+      },
+      {
+        "es": "Pensé que habían invitado a todo el coro excepto a mí. De poco sirve que me ponga a acusar cuando ni siquiera he abierto el cajón de las invitaciones.",
+        "en": "I thought they'd invited the whole choir except me. There's little point accusing them when I haven't even opened the invitation drawer."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Los celos te ayudan a detectar mentiras con precisión.",
+        "en": "Jealousy helps you detect lies accurately."
+      },
+      {
+        "es": "Todo amigo debe pasar todo su tiempo contigo.",
+        "en": "Every friend should spend all their time with you."
+      },
+      {
+        "es": "Conviene callar todas las dudas para no cambiar una relación.",
+        "en": "You should always hide any doubts so a relationship won't change."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 27,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": []
+    }
+  },
+  {
+    "id": "tiempos",
+    "expression": "Los tiempos cambian",
+    "literal": "Times change.",
+    "meaning": "Practices and circumstances change, and it helps to adapt to them.",
+    "equivalent": "Times change.",
+    "explanation": "La vida cambia y puede ser necesario aprender otras maneras de hacer lo de siempre.",
+    "region": "alba",
+    "difficulty": 1,
+    "categories": [
+      "cambio",
+      "adaptación"
+    ],
+    "usage": "Expresión corriente que invita a reconocer cambios en las costumbres.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [],
+    "examples": [
+      {
+        "es": "La bibliotecaria empezó a prestar libros electrónicos porque muchos lectores los pedían.",
+        "en": "The librarian began lending e-books because readers asked for them."
+      },
+      {
+        "es": "El pequeño comercio empezó a abrir por la tarde cuando cerraron la escuela de la calle.",
+        "en": "The small shop began opening in the afternoon when the school on its street closed."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Mi abuelo anotaba los turnos del horno con piedras. Ahora hay tantos vecinos que necesito un papel y, por lo que veo, gafas.",
+        "en": "My grandfather scheduled oven turns with stones. There are so many neighbors now that I need a sheet of paper and, by the look of it, glasses."
+      },
+      {
+        "es": "Quedamos en dejar recados en el poste. Ahora los niños se mandan avisos desde casa y nadie mira el poste. Voy a preguntarles cómo lo hacen.",
+        "en": "We used to leave messages on the post. Now the kids send messages from home and nobody looks at the post. I'm going to ask how they do it."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Una costumbre familiar hay que conservarla siempre tal como empezó.",
+        "en": "A family custom should always be kept exactly as it began."
+      },
+      {
+        "es": "Cada generación se equivoca de forma parecida.",
+        "en": "Each generation makes similar mistakes."
+      },
+      {
+        "es": "Si algo funcionó ayer, funcionará mejor sin ajustes mañana.",
+        "en": "If something worked yesterday, it will work better tomorrow without changes."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 28,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": []
+    }
+  },
+  {
+    "id": "manana",
+    "expression": "Mañana será otro día",
+    "literal": "Tomorrow will be another day.",
+    "meaning": "Rest or a fresh start can make a difficult issue easier to face.",
+    "equivalent": "Tomorrow is another day.",
+    "explanation": "Si hoy estás cansado o atascado, puedes descansar y mirar el problema con más calma mañana.",
+    "region": "alba",
+    "difficulty": 1,
+    "categories": [
+      "paciencia",
+      "descanso"
+    ],
+    "usage": "Fórmula familiar. La prolongación tiene un tono humorístico y usa vocabulario antiguo sobre la discapacidad.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [
+      "Mañana será otro día, y verá el tuerto los espárragos"
+    ],
+    "examples": [
+      {
+        "es": "Se hizo de noche mientras montaban el armario. Guardaron las herramientas y lo acabaron al día siguiente.",
+        "en": "Night fell while they were assembling the cabinet. They put away their tools and finished the next day."
+      },
+      {
+        "es": "Antes de responder a un correo que le había enfadado, Belén se dio una noche para pensar.",
+        "en": "Before replying to an email that had angered her, Belén gave herself a night to think."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Si sigo con este cartel, voy a clavar otra letra al revés. Faltan tres horas para la madrugada y el martillo ya pesa como un yunque.",
+        "en": "If I keep at this sign, I'll hammer another letter on backwards. Dawn is hours away and the hammer already feels like an anvil."
+      },
+      {
+        "es": "A estas horas he sumado la cuenta del horno cuatro veces y me dan cuatro totales. Me voy a acostar antes de que aparezca un quinto.",
+        "en": "At this hour I've added up the oven bill four times and have four totals. I'm going to bed before a fifth appears."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Hay que resolver todos los problemas antes de dormir.",
+        "en": "Every problem should be solved before going to bed."
+      },
+      {
+        "es": "Madrugar por sí solo garantiza que una tarea salga bien.",
+        "en": "Getting up early by itself guarantees a task will go well."
+      },
+      {
+        "es": "Si algo sale mal al final del día, lo mejor es abandonarlo para siempre.",
+        "en": "If something goes wrong late in the day, it's best to give it up forever."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 29,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": []
+    }
+  },
+  {
+    "id": "contento",
+    "expression": "Nadie está contento con su suerte",
+    "literal": "No one is happy with their lot.",
+    "meaning": "People can keep wanting a different lot in life even when what they have is enough.",
+    "equivalent": "The grass is always greener on the other side of the fence.",
+    "explanation": "A veces alguien nunca se conforma con lo que le toca, aunque ya tenga suficiente.",
+    "region": "mercado",
+    "difficulty": 2,
+    "categories": [
+      "inconformidad",
+      "comparación"
+    ],
+    "usage": "Tradicional. Nadie funciona como exageración retórica.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [],
+    "examples": [
+      {
+        "es": "Cuando cambiaron las mesas, Elsa, que antes quería sentarse junto a la ventana, empezó a pedir un sitio lejos de ella.",
+        "en": "When the desks moved, Elsa, who had wanted to sit by the window, started asking to sit away from it."
+      },
+      {
+        "es": "Julio deseaba un trabajo fijo y, cuando lo consiguió, dijo que echaba de menos la libertad de antes.",
+        "en": "Julio wanted a steady job and, when he got one, said he missed his old freedom."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Recibí el mejor puesto de aceitunas. La primera semana quería más sol. Ahora me han puesto al sol y resulta que prefería la sombra.",
+        "en": "I got the best olive stall. The first week I wanted more sun. Now I've been put in the sun, and it turns out I liked the shade."
+      },
+      {
+        "es": "El tendero pidió un local más grande. Ahora que cabe todo, se queja de tener demasiado suelo que barrer.",
+        "en": "The merchant asked for a bigger shop. Now that everything fits, he complains he has too much floor to sweep."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Para mejorar hay que rechazar cualquier oportunidad que no sea perfecta.",
+        "en": "To improve, reject any opportunity that is not perfect."
+      },
+      {
+        "es": "Quien trabaja más siempre acaba satisfecho.",
+        "en": "Those who work harder always end up satisfied."
+      },
+      {
+        "es": "No es posible saber cómo vive otra persona.",
+        "en": "It is impossible to know how another person lives."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 30,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": []
+    }
+  },
+  {
+    "id": "joroba",
+    "expression": "Ningún jorobado ve su joroba",
+    "literal": "No hunchback sees their own hump.",
+    "meaning": "People may criticize faults in others while failing to notice the same faults in themselves.",
+    "equivalent": "The pot calling the kettle black.",
+    "explanation": "Una persona puede señalar los defectos ajenos sin reconocer que tiene el mismo defecto.",
+    "region": "mascaras",
+    "difficulty": 3,
+    "categories": [
+      "autocrítica",
+      "hipocresía"
+    ],
+    "usage": "Tradicional. La imagen corporal puede resultar ofensiva hoy; se conserva con finalidad histórica y figurada.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [
+      "Ningún jorobado se ve la joroba"
+    ],
+    "examples": [
+      {
+        "es": "Clara criticó que la gente llegara tarde y luego entró veinte minutos después de la hora acordada.",
+        "en": "Clara criticized people for being late, then arrived twenty minutes after the time they had agreed."
+      },
+      {
+        "es": "Luis se quejó del ruido de los vecinos sin acordarse de sus propios ensayos de batería.",
+        "en": "Luis complained about the neighbors' noise without thinking of his own drum practice."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "El encargado del desfile me riñe por dejar papeles en la plaza. Detrás de él, cuatro de sus propios borradores salen volando. ¿Cómo se lo señalo?",
+        "en": "The parade manager scolds me for leaving papers in the square. Behind him, four of his own drafts are blowing away. How do I point it out?"
+      },
+      {
+        "es": "Mira a Raúl protestando por las interrupciones. No me dejó terminar ninguna frase durante la discusión del cartel.",
+        "en": "Look at Raúl complaining about interruptions. He wouldn't let me finish a single sentence while we discussed the sign."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Los defectos más visibles son los que más nos cuesta perdonar.",
+        "en": "The most visible faults are the hardest to forgive."
+      },
+      {
+        "es": "Hay que atender solo a las críticas de los amigos.",
+        "en": "You should only listen to criticism from friends."
+      },
+      {
+        "es": "Lo que haces en público nunca refleja tu carácter.",
+        "en": "What you do in public never reflects your character."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 31,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://cvc.cervantes.es/LENGUA/refranero/Ficha.aspx?Lng=0&Par=59149"
+      ]
+    }
+  },
+  {
+    "id": "gallinero",
+    "expression": "No cantan dos gallos en un gallinero",
+    "literal": "Two roosters don't crow in one henhouse.",
+    "meaning": "Rival leaders who both insist on control can make a shared organization unworkable.",
+    "equivalent": "Too many cooks spoil the broth.",
+    "explanation": "Cuando dos personas quieren mandar sobre lo mismo y no acuerdan cómo hacerlo, surgen peleas y confusión.",
+    "region": "castillo",
+    "difficulty": 2,
+    "categories": [
+      "autoridad",
+      "conflicto"
+    ],
+    "usage": "Se aplica metafóricamente a dos jefaturas que compiten en un espacio compartido.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [
+      "No pueden cantar dos gallos en un mismo gallinero"
+    ],
+    "examples": [
+      {
+        "es": "Dos coordinadores daban instrucciones opuestas al mismo grupo y al final no salió el pedido.",
+        "en": "Two coordinators gave opposite directions to the same crew, and the order went unfilled."
+      },
+      {
+        "es": "Las dos capitanas resolvieron sus choques al repartirse los turnos de mando.",
+        "en": "The two captains resolved their clashes by taking command on separate shifts."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "La capitana manda izar banderas. El mayordomo manda bajarlas. Llevamos media mañana con la cuerda a mitad del asta.",
+        "en": "The captain orders the flags raised. The steward orders them lowered. We've spent half the morning with the rope halfway up the pole."
+      },
+      {
+        "es": "La regidora ordenó que la obra empezara con un solo de flauta. El director dio la orden contraria a la vez. Ahora media orquesta espera y media toca.",
+        "en": "The stage manager ordered the play to start with a flute solo. The conductor gave the opposite order at the same moment. Now half the orchestra is waiting and half is playing."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Una voz debe ser mucho más alta que las demás para que la escuchen.",
+        "en": "One voice has to be much louder than the others to be heard."
+      },
+      {
+        "es": "La mejor forma de mandar es no consultar nunca a nadie.",
+        "en": "The best way to lead is never to consult anyone."
+      },
+      {
+        "es": "Dos personas a cargo siempre se ponen de acuerdo enseguida.",
+        "en": "Two people in charge always agree immediately."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 32,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": []
+    }
+  },
+  {
+    "id": "harina",
+    "expression": "No hay harina sin salvado",
+    "literal": "There is no flour without bran.",
+    "meaning": "Good things come with drawbacks or inconvenient parts.",
+    "equivalent": "There is no wheat without chaff.",
+    "explanation": "Es difícil quedarse con todo lo bueno de algo y librarse de todos sus inconvenientes.",
+    "region": "mercado",
+    "difficulty": 3,
+    "categories": [
+      "inconvenientes",
+      "decisión"
+    ],
+    "usage": "En desuso según el Refranero multilingüe. El salvado es la cubierta del grano que se separa de la harina al tamizar.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [],
+    "examples": [
+      {
+        "es": "El piso nuevo era más luminoso, pero quedaba más lejos del trabajo.",
+        "en": "The new apartment was brighter but farther from work."
+      },
+      {
+        "es": "La bicicleta prestada era gratis y hacía un ruido raro en cada cuesta.",
+        "en": "The borrowed bike was free and made a strange noise on every hill."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "El molino nuevo saca el doble de harina. También me regala el doble de cubos que limpiar. De todas formas, me lo quedo.",
+        "en": "The new mill makes twice as much flour. It also leaves me twice as many buckets to clean. I'm keeping it anyway."
+      },
+      {
+        "es": "La panadera me regaló el horno viejo. Antes de disfrutarlo he tenido que encontrar un carro, echar cuatro viajes y reparar una puerta rota.",
+        "en": "The baker gave me her old oven. Before enjoying it, I've had to find a cart, make four trips, and fix a broken door."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Solo los cambios que mejoran todo merecen la pena.",
+        "en": "A change is only worthwhile if it improves everything."
+      },
+      {
+        "es": "Los defectos de un producto desaparecen cuando es barato.",
+        "en": "A product's drawbacks disappear when it's cheap."
+      },
+      {
+        "es": "La mejor forma de ahorrar es no comprar los utensilios que necesitas.",
+        "en": "The best way to save is not to buy the tools you need."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 33,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Lng=0&Par=59183"
+      ]
+    }
+  },
+  {
+    "id": "madrugar",
+    "expression": "No por mucho madrugar, amanece más temprano.",
+    "literal": "However early you rise, dawn comes no sooner.",
+    "meaning": "Hurrying or starting unusually early cannot bring forward an event with its own timing.",
+    "equivalent": null,
+    "explanation": "Hay cosas que necesitan su tiempo. Por mucho que te adelantes, no siempre puedes hacer que ocurran antes.",
+    "region": "bosque",
+    "difficulty": 2,
+    "categories": [
+      "paciencia",
+      "tiempo"
+    ],
+    "usage": "Uso reconocible al advertir contra las prisas. La expresión conserva la coma de la fuente.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [
+      "No por mucho madrugar amanece más temprano"
+    ],
+    "examples": [
+      {
+        "es": "Elena llegó demasiado pronto a recoger el informe, pero aún tenía que esperar a que abriera la oficina.",
+        "en": "Elena arrived much too early to collect the report, but still had to wait for the office to open."
+      },
+      {
+        "es": "La masa necesitaba una hora para subir. Asomarse al cuenco cada cinco minutos no cambió nada.",
+        "en": "The dough needed an hour to rise. Peeking into the bowl every five minutes didn't change anything."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Me levanté antes que la panadera para ver el azafrán abrirse. Ahora hace frío, el sendero está oscuro y las flores siguen cerradas.",
+        "en": "I got up before the baker to see the saffron flowers open. Now it's cold, the trail is dark, and the flowers are still closed."
+      },
+      {
+        "es": "Puse la olla en el fuego una hora antes. Eso no cambia que los garbanzos lleven solo diez minutos dentro, por mucho que me impaciente.",
+        "en": "I put the pot on an hour early. It doesn't change the fact that the chickpeas have only been in it for ten minutes, however impatient I get."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "El que se prepara primero consigue siempre lo que busca.",
+        "en": "The first to prepare always gets what they want."
+      },
+      {
+        "es": "Dormir más tiempo hace que puedas acabar antes un trabajo.",
+        "en": "Sleeping longer lets you finish work earlier."
+      },
+      {
+        "es": "Todo sale mejor si empiezas cuando los demás todavía duermen.",
+        "en": "Everything turns out better if you start while everyone else is still asleep."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 34,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": []
+    }
+  },
+  {
+    "id": "tortilla",
+    "expression": "No se puede hacer tortilla sin romper los huevos",
+    "literal": "You can't make an omelet without breaking the eggs.",
+    "meaning": "Some goals involve sacrifices or damage, which speakers may defend or dispute.",
+    "equivalent": "You can't make an omelet without breaking eggs.",
+    "explanation": "Para conseguir algo, a veces hay que aceptar un coste. El refrán no decide si ese coste es justo.",
+    "region": "castillo",
+    "difficulty": 2,
+    "categories": [
+      "coste",
+      "decisiones"
+    ],
+    "usage": "Se usa para presentar un coste como inevitable. Ese encuadre se puede cuestionar si el coste lo soporta otra persona.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [
+      "No se puede hacer tortilla sin romper algunos huevos",
+      "No se puede hacer una tortilla sin romper algunos huevos",
+      "No se puede hacer una tortilla sin romper los huevos"
+    ],
+    "examples": [
+      {
+        "es": "La carpintera tuvo que desarmar una silla rota para aprovechar su madera en un banco.",
+        "en": "The carpenter had to take a broken chair apart to reuse its wood in a bench."
+      },
+      {
+        "es": "Para arreglar las tuberías cerraron el agua una mañana, tras informar a cada vecino.",
+        "en": "To fix the pipes, they shut off the water for a morning after telling every neighbor."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "La pared se inclina sobre la calle. Para colocar los puntales tengo que desmontar parte del mosaico. ¿Qué diría quien insiste en que ese coste es inevitable?",
+        "en": "The wall is leaning toward the street. To shore it up I need to remove part of the mosaic. What would someone say if they insisted that cost was unavoidable?"
+      },
+      {
+        "es": "Para que vuelva a sonar el reloj, tendré que quitar sus engranajes gastados. Uno está grabado con el nombre de mi abuelo; ojalá hubiera otra manera.",
+        "en": "To make the clock chime again, I'll have to remove its worn gears. One is engraved with my grandfather's name. I wish there were another way."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Cualquier fin justifica cualquier daño.",
+        "en": "Any end justifies any harm."
+      },
+      {
+        "es": "Si una solución exige perder algo, deja de ser una solución.",
+        "en": "If a solution involves a loss, it stops being a solution."
+      },
+      {
+        "es": "Conviene aceptar el primer coste que se ofrece.",
+        "en": "You should accept the first cost you're offered."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 35,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://www.elconfidencial.com/alma-corazon-vida/2014-01-07/de-donde-viene-no-se-puede-hacer-una-tortilla-sin-romper-algunos-huevos_72026/"
+      ]
+    }
+  },
+  {
+    "id": "verdades",
+    "expression": "No todas las verdades son para dichas",
+    "literal": "Not every truth is for saying.",
+    "meaning": "Being truthful does not require voicing every true thought in every setting.",
+    "equivalent": "Not every truth is fit to be told.",
+    "explanation": "Hay cosas ciertas que no hace falta decir, sobre todo si pueden herir o divulgar algo privado.",
+    "region": "bosque",
+    "difficulty": 3,
+    "categories": [
+      "tacto",
+      "discreción"
+    ],
+    "usage": "El artículo califica de arcaica esta formulación. Se documentan formulaciones más transparentes.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [
+      "No todas las verdades se pueden decir",
+      "No todas las verdades son para decir"
+    ],
+    "examples": [
+      {
+        "es": "Durante un brindis, Maia se guardó un dato personal que nadie necesitaba oír.",
+        "en": "During a toast, Maia kept a personal detail to herself that nobody needed to hear."
+      },
+      {
+        "es": "Carlos esperó a estar a solas con su amiga antes de decirle que se le había manchado la camisa.",
+        "en": "Carlos waited until he was alone with his friend to tell her she'd stained her shirt."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Es verdad que mi vecino necesitó ayuda para leer el aviso. Se lo conté al tablón entero sin preguntar. Había una manera más discreta de ayudar, ¿verdad?",
+        "en": "It's true my neighbor needed help reading the notice. I told everyone at the board without asking. There was a more discreet way to help, wasn't there?"
+      },
+      {
+        "es": "El retrato no se parece en nada al alcalde. Si se lo digo ahora, delante de su hija que lo pintó, solo lograré hacerla sentir mal.",
+        "en": "The portrait looks nothing like the mayor. If I tell him now in front of his daughter who painted it, all I'll do is embarrass her."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Mentir siempre evita que alguien salga herido.",
+        "en": "Lying always keeps someone from getting hurt."
+      },
+      {
+        "es": "Las conversaciones privadas son el sitio ideal para inventar rumores.",
+        "en": "Private conversations are the ideal place to invent rumors."
+      },
+      {
+        "es": "Si algo es cierto, hay que decirlo enseguida ante todo el mundo.",
+        "en": "If something is true, you should immediately tell it in front of everyone."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 36,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Par=59239&Lng=0"
+      ]
+    }
+  },
+  {
+    "id": "oregano",
+    "expression": "No todo el monte es orégano",
+    "literal": "Not the whole hillside is oregano.",
+    "meaning": "A seemingly attractive undertaking still has hard parts or disappointments.",
+    "equivalent": "It's not all sunshine and roses.",
+    "explanation": "No todo es tan fácil, bueno o agradable como parecía al principio.",
+    "region": "puerto",
+    "difficulty": 2,
+    "categories": [
+      "dificultad",
+      "expectativas"
+    ],
+    "usage": "Tradicional. Se usa al descubrir inconvenientes en algo que parecía fácil o agradable.",
+    "regionalUsage": "Registrado en España, con usos documentados fuera de ella.",
+    "uncertainty": null,
+    "variants": [],
+    "examples": [
+      {
+        "es": "La huerta dio muchas verduras, pero mantenerla durante agosto exigió regar todas las tardes.",
+        "en": "The garden produced a lot of vegetables, but keeping it alive through August meant watering every afternoon."
+      },
+      {
+        "es": "El viaje pintaba muy bien hasta que Irene vio las horas de espera entre autobuses.",
+        "en": "The trip looked great until Irene saw all the waiting between buses."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Desde el puerto parece que vivimos entre fiestas. Te invito a subir veinte cajas de sal a cubierta cuando arrecia el viento, y lo hablamos.",
+        "en": "From the port it looks like one big holiday. Come lift twenty crates of salt onto the deck in a rising wind and we'll talk."
+      },
+      {
+        "es": "Este puerto me pareció la vida ideal hasta que tuve que desatar redes mojadas, con frío y sin saber dónde acababa una y empezaba la otra.",
+        "en": "This harbor looked like the perfect life until I had to untangle wet nets in the cold without knowing where one ended and the next began."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Cuando un lugar se hace difícil, conviene buscar otro enseguida.",
+        "en": "As soon as a place gets difficult, you should find another."
+      },
+      {
+        "es": "Un oficio requiere siempre cambiar las costumbres del pueblo.",
+        "en": "A trade always requires changing a town's customs."
+      },
+      {
+        "es": "Un problema desaparece cuando empiezas a divertirte.",
+        "en": "A problem goes away when you start having fun."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 37,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://www.20minutos.es/cultura/blogs/yaestaellistoquetodolosabe/donde-proviene-expresion-no-todo-monte-es-oregano-5625888/"
+      ]
+    }
+  },
+  {
+    "id": "llueve",
+    "expression": "Nunca llueve a gusto de todos",
+    "literal": "It never rains to everyone's liking.",
+    "meaning": "A single decision or outcome is unlikely to please everybody.",
+    "equivalent": "You can't please everyone.",
+    "explanation": "La misma cosa puede gustar a una persona y molestar a otra. Es difícil contentar a todo el mundo.",
+    "region": "alba",
+    "difficulty": 2,
+    "categories": [
+      "gustos",
+      "perspectiva"
+    ],
+    "usage": "Usado cuando un cambio beneficia a unas personas y molesta a otras.",
+    "regionalUsage": null,
+    "uncertainty": null,
+    "variants": [
+      "Nunca llueve al gusto de todos"
+    ],
+    "examples": [
+      {
+        "es": "El cambio de horario agradó a quienes madrugaban y fastidió a quienes trabajaban de noche.",
+        "en": "The new schedule pleased early risers and annoyed people who worked nights."
+      },
+      {
+        "es": "Los niños celebraron que nevara; sus padres empezaron a limpiar la entrada.",
+        "en": "The children cheered when it snowed; their parents began clearing the driveway."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Si ponemos el baile de tarde, podrán ir los niños. Si lo hacemos de noche, llegarán los panaderos. El ayuntamiento sigue esperando una hora que guste a todos.",
+        "en": "If we hold the dance in the afternoon, the children can come. At night, the bakers can make it. The town hall is still waiting for a time everyone likes."
+      },
+      {
+        "es": "Cuando quitaron el tejado de la plaza, los del puesto de flores celebraron la luz. Los que venden queso me pidieron que devolviera la sombra.",
+        "en": "When they removed the square's roof, the flower sellers cheered the light. The cheese sellers asked me to bring back the shade."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Lo mejor es preguntar solo a quienes piensan igual que tú.",
+        "en": "It's best to ask only people who already agree with you."
+      },
+      {
+        "es": "La mayoría siempre disfruta de la misma decisión.",
+        "en": "Most people always enjoy the same decision."
+      },
+      {
+        "es": "La lluvia solo sienta bien al que está de vacaciones.",
+        "en": "Rain only pleases people on vacation."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 38,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Par=59248&Lng=0"
+      ]
+    }
+  },
+  {
+    "id": "ladrador",
+    "expression": "Perro ladrador, poco mordedor",
+    "literal": "A barking dog isn't much of a biter.",
+    "meaning": "People who sound threatening may be all bluster and little action.",
+    "equivalent": "All bark and no bite.",
+    "explanation": "Quien hace muchas amenazas puede quedarse solo en palabras. Se dice de quien impresiona sin actuar.",
+    "region": "mascaras",
+    "difficulty": 1,
+    "categories": [
+      "amenazas",
+      "apariencias"
+    ],
+    "usage": "De uso coloquial. Es una observación figurada y no una regla de seguridad sobre perros ni amenazas.",
+    "regionalUsage": "Documentado, entre otros lugares, en Perú en un análisis de la Universidad de Piura.",
+    "uncertainty": null,
+    "variants": [
+      "Perro que ladra no muerde"
+    ],
+    "examples": [
+      {
+        "es": "Un rival anunció que destrozaría el récord y luego ni siquiera se inscribió.",
+        "en": "A rival announced he would smash the record and then never even entered."
+      },
+      {
+        "es": "La clienta amenazó durante diez minutos con irse y luego pidió otro café.",
+        "en": "The customer spent ten minutes threatening to leave and then ordered another coffee."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "El hombre del balcón lleva toda la mañana anunciando que echará a bailarines y músicos. No ha bajado ni el primer escalón.",
+        "en": "The man on the balcony has announced all morning that he'll throw out the dancers and musicians. He hasn't come down a single step."
+      },
+      {
+        "es": "El jefe del taller juró que haría retirar la escenografía si se volvía a usar ese color. Ahí lo tienes, el color sigue y él ha pedido otra brocha.",
+        "en": "The workshop chief swore he'd have the scenery taken away if we used that color again. There it is: the color stayed and he asked for another brush."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Quien habla con voz baja tiene siempre razón.",
+        "en": "Someone who speaks quietly is always right."
+      },
+      {
+        "es": "Las amenazas ruidosas suelen cumplirse antes.",
+        "en": "Loud threats are usually carried out first."
+      },
+      {
+        "es": "Es mejor presumir de lo que aún no has hecho.",
+        "en": "It's better to boast about things you haven't done yet."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 39,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://www.udep.edu.pe/hoy/2024/11/frasemas-y-paremias-perro-ladrador-poco-mordedor/"
+      ]
+    }
+  },
+  {
+    "id": "roma",
+    "expression": "Todos los caminos conducen a Roma",
+    "literal": "All roads lead to Rome.",
+    "meaning": "Different approaches can lead to the same objective.",
+    "equivalent": "All roads lead to Rome.",
+    "explanation": "Hay varias maneras de llegar al mismo resultado. Un camino distinto también puede servir.",
+    "region": "puerto",
+    "difficulty": 1,
+    "categories": [
+      "ingenio",
+      "rutas"
+    ],
+    "usage": "Fórmula de alcance internacional. Roma es la imagen del destino compartido.",
+    "regionalUsage": null,
+    "uncertainty": "La relación con el Miliario de Oro es una hipótesis sobre el origen; no hace falta para comprender el proverbio.",
+    "variants": [
+      "Todos los caminos llevan a Roma"
+    ],
+    "examples": [
+      {
+        "es": "Eva estudió con apuntes y Mateo con conversaciones. Ambos aprobaron el mismo examen.",
+        "en": "Eva studied from notes and Mateo through conversation. Both passed the same exam."
+      },
+      {
+        "es": "Un grupo cruzó el puente y otro rodeó la colina. Llegaron juntos al refugio.",
+        "en": "One group crossed the bridge and the other rounded the hill. They reached the shelter together."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "El puente está cerrado. El barquero dice que puede llevar la caja al faro y mi hija dice que conoce la senda alta. Lo importante es que llegue la lente.",
+        "en": "The bridge is shut. The ferryman can take the crate to the lighthouse, and my daughter knows the high path. All that matters is getting the lens there."
+      },
+      {
+        "es": "Una receta pide encender la leña. Yo tengo un hornillo y Clara un horno de barro. Si los tres conseguimos cocer el pan, todos llegaremos a la misma mesa.",
+        "en": "One recipe calls for a wood fire. I have a hot plate and Clara has a clay oven. If all three of us can bake the bread, we'll make it to the same table."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "El camino más corto será siempre el más seguro.",
+        "en": "The shortest route will always be the safest."
+      },
+      {
+        "es": "Para llegar a tiempo hay que seguir la ruta que eligen los demás.",
+        "en": "To arrive on time, follow the route others choose."
+      },
+      {
+        "es": "Si un camino falla, hay que renunciar al objetivo.",
+        "en": "If one route fails, the goal should be abandoned."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 40,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://www.elmundo.es/como/2023/04/14/6439710321efa0ce028b45bb.html"
+      ]
+    }
+  },
+  {
+    "id": "churras",
+    "expression": "No hay que mezclar churras con merinas",
+    "literal": "Don't mix Churra sheep with Merino sheep.",
+    "meaning": "Don't conflate things that belong to different categories or compare them as though they were identical.",
+    "equivalent": "Don't compare apples and oranges.",
+    "explanation": "No hay que tratar como iguales cosas que son de clases distintas, aunque se parezcan.",
+    "region": "castillo",
+    "difficulty": 3,
+    "categories": [
+      "distinciones",
+      "razonamiento"
+    ],
+    "usage": "De uso actual según el Refranero multilingüe. Churras y merinas son razas de oveja. La variante con churros es una reinterpretación popular de la forma histórica.",
+    "regionalUsage": "Registrado en el refranero de España.",
+    "uncertainty": null,
+    "variants": [
+      "mezclar churros con merinos.",
+      "No mezcles churras con merinas",
+      "Mezclar churras con merinas",
+      "No hay que mezclar churros con merinos"
+    ],
+    "examples": [
+      {
+        "es": "Marta separó el presupuesto del arreglo y lo que costaba mantenerlo cada año.",
+        "en": "Marta kept the repair budget separate from the yearly cost of upkeep."
+      },
+      {
+        "es": "Para decidir la ruta, Álvaro no juntó las opiniones sobre belleza con los avisos sobre seguridad.",
+        "en": "To choose a route, Álvaro didn't lump scenic ratings in with safety warnings."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Me están comparando el dinero que cuesta alquilar una carreta por un día con lo que cuesta comprarla de por vida. Si mezclamos esas cuentas, el taller pagará dos veces.",
+        "en": "They're comparing a day's cart rental to its purchase price for life. If we mix up those sums, the workshop will pay twice."
+      },
+      {
+        "es": "En el acta han contado un turno de vigilancia como si fuera una entrega de alimentos. Sirven para ayudar, sí, pero son trabajos distintos y se anotan por separado.",
+        "en": "They've counted a watch shift in the minutes as if it were a delivery of food. Both help, yes, but they're different jobs and go on separate rolls."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Cuantas más diferencias hay entre dos cosas, más justo resulta puntuarlas igual.",
+        "en": "The more different two things are, the fairer it is to score them alike."
+      },
+      {
+        "es": "Toda comparación es inútil, aunque las dos opciones sean equivalentes.",
+        "en": "Every comparison is useless, even when both options are equivalent."
+      },
+      {
+        "es": "Los precios altos y bajos se explican siempre por la calidad.",
+        "en": "High and low prices are always explained by quality."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 41,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Lng=0&Par=59214",
+        "https://fundacionglobalnature.org/naturalezapastoreada/no-mezclar-churras-con-merinas-hoy-hablamos-de-la-churra-simbolo-de-tradicion-resistencia-y-belleza/",
+        "https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Par=59214&Lng=0"
+      ]
+    }
+  },
+  {
+    "id": "boca",
+    "expression": "En boca cerrada no entran moscas",
+    "literal": "Flies don't enter a closed mouth.",
+    "meaning": "Keeping quiet can spare you trouble from speaking unnecessarily.",
+    "equivalent": "Silence is golden.",
+    "explanation": "A veces es mejor callar. Al no decir de más puedes evitar rumores, líos o malos entendidos.",
+    "region": "bosque",
+    "difficulty": 1,
+    "categories": [
+      "discreción",
+      "prudencia"
+    ],
+    "usage": "De uso coloquial, para elogiar el silencio prudente.",
+    "regionalUsage": null,
+    "uncertainty": "La conexión histórica con Babilonia que señala Wikipedia aparece marcada como necesitada de cita.",
+    "variants": [
+      "En boca cerrada no entra mosca"
+    ],
+    "examples": [
+      {
+        "es": "En la reunión, Olivia no repitió lo que había oído por el pasillo y evitó extender el rumor.",
+        "en": "At the meeting Olivia didn't repeat what she'd heard in the hallway, so the rumor went no further."
+      },
+      {
+        "es": "Los compañeros lo provocaron, pero Andrés siguió trabajando y la discusión no creció.",
+        "en": "His coworkers baited him, but Andrés kept working and the argument didn't grow."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Si digo que vi un destello entre los pinos, mañana habrá cien curiosos y ninguna seta. Quizá deba guardármelo hasta tener las cosas claras.",
+        "en": "If I say I saw a flash among the pines, tomorrow there'll be a hundred curious people and no mushrooms. Maybe I should keep quiet until I know what it was."
+      },
+      {
+        "es": "No reconocí a la persona del cartel. Antes de dar cualquier nombre, miré bien y me alegró no haber hablado: el dibujo estaba al revés.",
+        "en": "I didn't recognize the person on the sign. Before naming anyone, I took a close look and was glad I'd stayed quiet: the drawing was upside down."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Guardar silencio significa que uno tiene miedo.",
+        "en": "Keeping quiet means someone is afraid."
+      },
+      {
+        "es": "Hablar enseguida evita siempre que se difundan rumores.",
+        "en": "Speaking up immediately always stops rumors from spreading."
+      },
+      {
+        "es": "Los secretos ayudan a competir mejor cuando todo el mundo los sabe.",
+        "en": "Secrets help you compete when everyone knows them."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Origins",
+      "ordinal": 42,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": []
+    }
+  },
+  {
+    "id": "mal",
+    "expression": "Un mal llama a otro",
+    "literal": "One misfortune calls another.",
+    "meaning": "One setback can set off a chain of further problems.",
+    "equivalent": "Misfortunes never come singly.",
+    "explanation": "Un problema puede traer otro si sus consecuencias se van extendiendo.",
+    "region": "sierra",
+    "difficulty": 2,
+    "categories": [
+      "adversidad",
+      "consecuencias"
+    ],
+    "usage": "Documentado en el Quijote. Está cerca de Las desgracias nunca vienen solas; aquí se pone el foco en el encadenamiento.",
+    "regionalUsage": "También recogido en un estudio sobre Córdoba, Argentina.",
+    "uncertainty": null,
+    "variants": [
+      "Un mal llama a otro mal"
+    ],
+    "examples": [
+      {
+        "es": "Por una gotera se hinchó la puerta. Como no cerraba bien, entró el viento y rompió el cristal.",
+        "en": "A leak made the door swell. Since it wouldn't shut, the wind got in and broke the pane."
+      },
+      {
+        "es": "El retraso del tren hizo que Sara perdiera su enlace y llegara cuando la oficina ya había cerrado.",
+        "en": "The delayed train made Sara miss her connection and reach the office after it closed."
+      }
+    ],
+    "scenarios": [
+      {
+        "es": "Se soltó la tapa de la acequia, el agua deshizo el camino y ahora no puede pasar el carro que trae las piedras para arreglar la tapa.",
+        "en": "The sluice cover came loose, the water washed out the path, and now the cart bringing stones to fix the cover can't get through."
+      },
+      {
+        "es": "Se rajó un barril y mojó las ruedas de la carreta. En el camino embarrado se atascó la carreta y perdimos el turno del paso.",
+        "en": "A barrel cracked and spilled over the cart wheels. The cart bogged down on the muddy road, and we lost our turn at the crossing."
+      }
+    ],
+    "distractors": [
+      {
+        "es": "Un problema pequeño nunca cambia lo que viene después.",
+        "en": "A small problem never changes what happens next."
+      },
+      {
+        "es": "Una buena noticia siempre compensa una pérdida.",
+        "en": "Good news always makes up for a loss."
+      },
+      {
+        "es": "Cuando alguien tiene mala suerte, es porque nunca se prepara.",
+        "en": "If someone has bad luck, it means they never prepare."
+      }
+    ],
+    "source": {
+      "article": "https://en.wikipedia.org/wiki/Spanish_proverbs",
+      "revision": 1391025054,
+      "section": "Examples",
+      "ordinal": 43,
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "references": [
+        "https://cvc.cervantes.es/lengua/biblioteca_fraseologica/documentos/cantera-sevilla-sevilla_refranes-otras-paremias-y-fraseologismos-en-don-quijote-de-la-mancha.pdf#page=114",
+        "https://cvc.cervantes.es/lengua/refranero/Ficha.aspx?Lng=2&Par=58931",
+        "https://cvc.cervantes.es/literatura/cervantistas/congresos/cg_2006/cg_2006_60.pdf#page=3"
+      ]
+    }
+  }
+]

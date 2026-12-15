@@ -1,0 +1,48 @@
+EL MUNDO DE LOS REFRANES
+Corpus attribution / Atribución del corpus
+
+Source / Fuente
+“Spanish proverbs” by Wikipedia contributors.
+https://en.wikipedia.org/wiki/Spanish_proverbs
+Pinned revision / Revisión consultada (1391025054)
+https://en.wikipedia.org/w/index.php?title=Spanish_proverbs&oldid=1391025054
+Contributors and revision history / Contribuciones e historial
+https://en.wikipedia.org/w/index.php?title=Spanish_proverbs&action=history
+
+License / Licencia
+Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Adaptation
+The game records the wording of the 41 example headings, the saying
+quoted in Origins, and the separately identified saying “Un mal llama
+a otro.” Variants named in the article are accepted as answers. The
+corpus has been reorganized into regions and enriched with independent
+translations, explanations, usage notes, and answer choices. Original
+interwoven conversations place every expression in the game world. The resulting corpus is offered under CC BY-SA 4.0.
+References to additional sources appear in the database wherever used.
+
+Adaptación
+El juego recoge los 41 enunciados de Ejemplos, el refrán citado en
+Orígenes y el refrán «Un mal llama a otro», indicado por separado.
+Se aceptan las variantes mencionadas en el artículo. El corpus se ha
+organizado por regiones e incluye traducciones, explicaciones, notas
+de uso y opciones de respuesta de elaboración propia. Conversaciones
+originales enlazan todas las expresiones con el mundo del juego.
+El corpus resultante se ofrece bajo CC BY-SA 4.0. La base de datos
+incluye las referencias a fuentes adicionales cuando procede.
+
+Recorded voices / Voces grabadas
+
+Spanish and English game speech was generated ahead of time. The game
+distributes only the recorded clips.
+Kokoro-82M by hexgrad, Apache License 2.0
+https://huggingface.co/hexgrad/Kokoro-82M
+Piper ald and sharvard voice models
+https://huggingface.co/rhasspy/piper-voices
+The ald model uses the Ald Mexican Spanish speech dataset by rmcpantoja, Unlicense.
+https://huggingface.co/datasets/rmcpantoja/Ald_Mexican_Spanish_speech_dataset
+The sharvard model uses Sharvard_IJA by Vincent Aubanel, María Luisa
+García Lecumberri and Martin Cooke, listed as CC BY 3.0 in the Piper model card.
+https://doi.org/10.7488/ds/75
+https://creativecommons.org/licenses/by/3.0/
